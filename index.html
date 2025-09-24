@@ -1,0 +1,45 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Busca CEP - Exemplo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Busca CEP</h1>
+    <p>Digite um CEP (somente números) e pressione <strong>Enter</strong>.</p>
+
+
+    <div class="row">
+      <input id="cep" type="text" inputmode="numeric" placeholder="Ex: 01001000" maxlength="9">
+      <button id="btn">Buscar</button>
+    </div>
+
+
+    <div id="info" class="hint">Você pode inserir com ou sem hífen (ex: 01001-000 ou 01001000).</div>
+
+
+    <div id="result" class="result" style="display:none">
+      <div class="field"><div class="label">CEP</div><div id="r-cep" class="value"></div></div>
+      <div class="field"><div class="label">Logradouro</div><div id="r-log" class="value"></div></div>
+      <div class="field"><div class="label">Complemento</div><div id="r-comp" class="value"></div></div>
+      <div class="field"><div class="label">Bairro</div><div id="r-bairro" class="value"></div></div>
+      <div class="field"><div class="label">Localidade</div><div id="r-local" class="value"></div></div>
+      <div class="field"><div class="label">UF</div><div id="r-uf" class="value"></div></div>
+      <div class="field"><div class="label">IBGE</div><div id="r-ibge" class="value"></div></div>
+    </div>
+
+
+    <div id="error" class="error" style="display:none"></div>
+
+
+    <p class="small">Fonte: <em>ViaCEP</em> — API pública para consulta de CEP.</p>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
